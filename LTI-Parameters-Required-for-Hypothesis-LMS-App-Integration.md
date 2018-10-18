@@ -12,10 +12,7 @@ The Hypothesis LMS application requires a number of LTI parameters to be availab
 * `context_id`: Unique ID for the current course; used to identify application resources related to the current course
 * `launch_presentation_return_url`: This URL helps the application know where to return the user after completing an action
 * `custom_canvas_course_id`: ?? Need to track this down
-
-## Recommended LTI Parameters
-
-* `lis_person_name_full`, `lis_person_name_given`, `lis_person_name_family`: Used to generate human-readable display names for Hypothesis LMS users. `lis_person_name_full` is preferred if present; `list_person_name_given` and `lis_person_name_family` will be used if `lis_person_name_full` is absent. If none of the three parameters are present, users will be created with the display name `Anonymous`
+* `lis_person_name_full`, `lis_person_name_given`, `lis_person_name_family`: Used to generate human-readable display names for Hypothesis LMS users.
 
 ## Unused LTI Parameters
 
