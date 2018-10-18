@@ -4,6 +4,14 @@ The Hypothesis LMS application requires a number of LTI parameters to be availab
 
 ## Required LTI Parameters
 
+### OAuth parameters
+
+These are used to verify the launch request:
+
+* `oauth_consumer_key`, `oauth_shared_secret`, `oauth_signature_method`, `oauth_timestamp`, `oauth_nonce`, `oauth_version`, `oauth_signature`.
+
+### Other parameters
+
 * `lti_message_type`, `lti_version`, `resource_link_id`: These LTI parameters are required for all LTI requests (not specific to Hypothesis integration). 
 * `tool_consumer_instance_guid`: This parameter identifies the LMS instance (e.g. institution) making the request and is needed to differentiate users between LMS instances and correctly associate course groups with their LMS instance.
 * `user_id`: This instance-unique, opaque user identifier is used to generate a deterministic Hypothesis username for each LMS user.
