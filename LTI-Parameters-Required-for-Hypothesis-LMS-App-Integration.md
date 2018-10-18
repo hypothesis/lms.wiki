@@ -19,7 +19,6 @@ These are used to verify the launch request:
 * `context_title`: This parameter is used to generate the appropriate name for course-wide groups (which hold the course's annotations).
 * `context_id`: Unique ID for the current course; used to identify application resources related to the current course
 * `launch_presentation_return_url`: This URL helps the application know where to return the user after completing an action
-* `custom_canvas_course_id`: ?? Need to track this down
 * `lis_person_name_full`, `lis_person_name_given`, `lis_person_name_family`: Used to generate human-readable display names for Hypothesis LMS users.
 
 ## Unused LTI Parameters
