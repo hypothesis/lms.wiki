@@ -32,3 +32,6 @@ There are a few common LTI parameters that the Hypothesis application does _not_
 * Any parameter beginning with `tool_consumer_instance_` **except** `tool_consumer_instance_guid`
 * Any parameter beginning with `tool_consumer_info_`
 
+## More Information about LMSes and LTI
+
+[Configuring LTI security settings in D2L/Brightspace](https://community.brightspace.com/s/article/LTI-Security-Settings)
