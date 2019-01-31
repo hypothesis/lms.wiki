@@ -12,7 +12,7 @@ These are used to verify the launch request:
 
 ### Other parameters
 
-* `lti_message_type`, `lti_version`, `resource_link_id`: These LTI parameters are required for all LTI requests (not specific to Hypothesis integration). 
+* `lti_message_type`, `lti_version`, `resource_link_id`: These LTI parameters are required for all LTI requests (not specific to Hypothesis integration). For more information on how our app uses `resource_link_id`, see [this document](https://github.com/hypothesis/lms/wiki/The-Hypothesis-LMS-app-and-resource_link_id).
 * `tool_consumer_instance_guid`: This parameter identifies the LMS instance (e.g. institution) making the request and is needed to differentiate users between LMS instances and correctly associate course groups with their LMS instance.
 * `user_id`: This instance-unique, opaque user identifier is used to generate a deterministic Hypothesis username for each LMS user.
 * `roles`: This parameter is used to identify `Instructor` and `Administrator` users, who are able to create course-wide groups to hold annotations.
