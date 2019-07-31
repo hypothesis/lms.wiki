@@ -1,6 +1,3 @@
-Testing the LTI App in Moodle
-=============================
-
 There's a Google doc with all the
 [URLs, usernames and passwords for our test LMS instances.](https://docs.google.com/document/d/1p7XiZclKWDlkOxlcuHXdkrsGtemGeR5gQiJ4qUq7o00/)
 
