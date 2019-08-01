@@ -18,7 +18,7 @@ You will need:
 
 To create a new assignment:
 
-![Creating an assignment](images/creating-an-assignment.gif)
+![Creating an assignment](images/canvas/creating-an-assignment.gif)
 
 1. Click the <kbd>+ Assignment</kbd> button on the course home page.
 
@@ -32,7 +32,7 @@ To create a new assignment:
     left, this will take you to the same page as is used for creating new
     assignments:</p>
 
-    <p><a href="editing-an-assignment.png" target="_blank" rel="noopener noreferrer"><img src="images/editing-an-assignment.png" alt="Editing an assignment" style="max-width:100%;"></a></p>
+    <p><a href="editing-an-assignment.png" target="_blank" rel="noopener noreferrer"><img src="images/canvas/editing-an-assignment.png" alt="Editing an assignment" style="max-width:100%;"></a></p>
    </details>
 
 2. Enter a title for your assignment
@@ -45,7 +45,7 @@ To create a new assignment:
 
 6. Canvas will now launch the Hypothesis LTI app's assignment configuration UI:
 
-   ![Assignment configuration UI](images/assignment-configuration-ui.png)
+   ![Assignment configuration UI](images/canvas/assignment-configuration-ui.png)
 
    There are four different types of assignment that you can create, and you should test each one:
 
@@ -73,7 +73,7 @@ You will need:
 [Test Course 1](https://hypothesis.instructure.com/courses/83/) contains
 pre-created test assignments of different types for both QA and production:
 
-![QA and production test assignments](images/qa-and-production-test-assignments.png)
+![QA and production test assignments](images/canvas/qa-and-production-test-assignments.png)
 
 All you have to do to test launching assignments as a student is login to the
 `eng+canvasstudent@hypothes.is` account and launch each of these test
@@ -81,4 +81,4 @@ assignments. There are handy <kbd>Previous</kbd> and <kbd>Next</kbd> buttons at
 the bottom of the page for moving between assignments, so you can quickly step
 through them all:
 
-![Launching assignments](images/launching-assignments.gif)
+![Launching assignments](images/canvas/launching-assignments.gif)
