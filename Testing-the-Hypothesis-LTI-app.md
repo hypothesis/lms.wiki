@@ -9,7 +9,9 @@ manually test the app's basic functionality in each LMS:
 
 * [Testing the LTI App's Standalone Pages](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App's-Standalone-Pages)
 * [Testing the LTI App in Canvas](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Canvas)
-* [Testing the LTI App in Blackboard](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Blackboard)
+* [Testing the LTI App in Blackboard Learn a.k.a. Blackboard Original](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Blackboard-Learn-a.k.a-Blackboard-Original)
+* [Testing the LTI App in Blackboard Ultra](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Blackboard-Ultra)
+
 * [Testing the LTI App in Moodle](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Moodle)
 * [Testing the LTI App in Brightspace](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Brightspace)
 * [Testing the LTI App in Sakai](https://github.com/hypothesis/lms/wiki/Testing-the-LTI-App-in-Sakai)
