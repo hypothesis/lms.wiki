@@ -9,7 +9,7 @@ Testing the process of launching assignments (as a student)
 
 You will need:
 
-* The passwords for username `modelstudent` (our student user) and username `professor` (our instructor account). Both are set up as users in the course site Hypothesis 101
+* The passwords for username `modelstudent` (our student user) and username `professor` (our instructor account). Both are set up as users in the course site Hypothesis 101.
 * You can create assignments in the [Hypothesis 101](https://blackboard.hypothes.is/webapps/blackboard/execute/modulepage/view?course_id=_16_1&cmp_tab_id=_23_1&editMode=true&mode=cpview) course site or create your own course. 
 
 ## Important! Installing the Hypothesis LMS app in BlackBoard
