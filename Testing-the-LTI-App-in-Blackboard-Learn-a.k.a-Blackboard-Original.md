@@ -47,3 +47,17 @@ You will need:
 * Navigate to the *Content* area of the course site, where Prod and QA assignments will be pre-populated
 
 All you have to do is click on the title of an assignment to make sure it launches properly. 
+
+Sanity-checking the LTI Tool Provider Configuration for `localhost`
+-------------------------------------------------------------------
+
+As mentioned above, installations of the Hypothesis LMS app should always be done per-assignment, not site-wide ("per link" and "site", respectively, in BlackBoard parlance).
+
+You can review currently-installed LTI Tool Providers by visiting https://blackboard.hypothes.is/webapps/blackboard/execute/blti/manageToolProviders as an appropriately-authorized admin user.
+
+If things go wrong with assignments associated with `localhost` installs, double-check that the configuration for the `localhost` tool provider is as follows:
+
+* Credentials: Per Link
+* Sends User Data: Role, Name
+
+It should not require SSL for User Data sending.
