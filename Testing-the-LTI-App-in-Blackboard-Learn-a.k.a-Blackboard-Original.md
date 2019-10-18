@@ -3,10 +3,6 @@ There's a Google doc with all the
 
 The instructions here pertain to our shared, test BlackBoard Learn installation at https://blackboard.hypothes.is
 
-
-Testing the process of launching assignments (as a student)
---------------------------------------------
-
 You will need:
 
 * The passwords for username `modelstudent` (our student user) and username `professor` (our instructor account). Both are set up as users in the course site Hypothesis 101.
@@ -28,7 +24,9 @@ Testing the process of creating new assignments (as a teacher)
 You will need:
 
 * The `professor` login
-* TODO Where to create assignments.
+* You can create assignments in the **Content** area of Hypothesis 101, which you can get to from the left navigation menu in the course site:
+
+![](https://github.com/hypothesis/support/blob/master/images/screenshot-blackboard.hypothes.is-2019.10.18-12_06_40.png?raw=true)
 
 To create a new assignment, follow the knowledge base article for [creating Hypothesis-enabled readings in BlackBoard](https://web.hypothes.is/help/creating-hypothesis-enabled-readings-in-blackboard/#if-an-administrator-has-not-installed-the-app). Keep in mind that there are lots of different BlackBoard UIs; try not to be thrown by that.
 
@@ -44,4 +42,6 @@ Testing the process of launching assignments (as a student)
 You will need:
 
 * The `modelstudent` login
-* TODO Instructions for launching an assignment
+* Navigate to the *Content* area of the course site, where Prod and QA assignments will be pre-populated
+
+All you have to do is click on the title of an assignment to make sure it launches properly. 
