@@ -6,7 +6,8 @@ The instructions here pertain to our shared, test BlackBoard Learn installation 
 You will need:
 
 * The passwords for username `modelstudent` (our student user) and username `professor` (our instructor account). Both are set up as users in the course site Hypothesis 101.
-* You can create assignments in the [Hypothesis 101](https://blackboard.hypothes.is/webapps/blackboard/execute/modulepage/view?course_id=_16_1&cmp_tab_id=_23_1&editMode=true&mode=cpview) course site or create your own course. 
+* You can test existing assignments or create new assignments in the [Hypothesis 101](https://blackboard.hypothes.is/webapps/blackboard/execute/modulepage/view?course_id=_16_1&cmp_tab_id=_23_1&editMode=true&mode=cpview) course site (or create your own course). 
+* Please do not modify or delete the 8 assignments that begin with "Prod -" or "QA -" as those are intended as semi-permanent test assignments.
 
 ## Important! Installing the Hypothesis LMS app in BlackBoard
 
