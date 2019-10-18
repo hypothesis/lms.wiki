@@ -1,5 +1,6 @@
-There's a Google doc with all the
-[URLs, usernames and passwords for our test LMS instances.](https://docs.google.com/document/d/1p7XiZclKWDlkOxlcuHXdkrsGtemGeR5gQiJ4qUq7o00/)
+There's a private devdata repo with all the
+[URLs, usernames and passwords for our test LMS instances](https://github.com/hypothesis/devdata)
+(Canvas, Blackboard, Moodle, ...)
 
 Testing the process of creating new assignments (as a teacher)
 -----------------------------------------------
