@@ -1,5 +1,6 @@
-There's a Google doc with all the
-[URLs, usernames and passwords for our test LMS instances.](https://docs.google.com/document/d/1p7XiZclKWDlkOxlcuHXdkrsGtemGeR5gQiJ4qUq7o00/)
+There's a private devdate repo with all the
+[URLs, usernames and passwords for our test LMS instances](https://github.com/hypothesis/devdata)
+(Canvas, Blackboard, Moodle, ...)
 
 The instructions here pertain to our shared, test BlackBoard Learn installation at https://blackboard.hypothes.is
 
