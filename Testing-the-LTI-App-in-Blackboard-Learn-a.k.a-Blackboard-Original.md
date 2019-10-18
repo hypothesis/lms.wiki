@@ -9,8 +9,8 @@ Testing the process of launching assignments (as a student)
 
 You will need:
 
-* Which shared student account to use TODO
-* Link to a course that has several assignments testing different envs/configs TODO
+* The passwords for username `modelstudent` (our student user) and username `professor` (our instructor account). Both are set up as users in the course site Hypothesis 101
+* You can create assignments in the [Hypothesis 101](https://blackboard.hypothes.is/webapps/blackboard/execute/modulepage/view?course_id=_16_1&cmp_tab_id=_23_1&editMode=true&mode=cpview) course site or create your own course. 
 
 ## Important! Installing the Hypothesis LMS app in BlackBoard
 
@@ -27,7 +27,7 @@ Testing the process of creating new assignments (as a teacher)
 
 You will need:
 
-* TODO Which shared instructor account to use.
+* The `professor` login
 * TODO Where to create assignments.
 
 To create a new assignment, follow the knowledge base article for [creating Hypothesis-enabled readings in BlackBoard](https://web.hypothes.is/help/creating-hypothesis-enabled-readings-in-blackboard/#if-an-administrator-has-not-installed-the-app). Keep in mind that there are lots of different BlackBoard UIs; try not to be thrown by that.
@@ -39,3 +39,9 @@ Note that you can configure an assignment to:
 
 Make sure to use the appropriate credentials for the environment you want to test against (see above).
 
+Testing the process of launching assignments (as a student)
+-----------------------------------------------
+You will need:
+
+* The `modelstudent` login
+* TODO Instructions for launching an assignment
