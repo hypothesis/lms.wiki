@@ -12,8 +12,8 @@ Canvas allows admins to [create scoped developer keys](https://canvas.instructur
 
 The use of scoped dev keys is not encouraged, as we might need to adjust the permissions/scopes needed by our app in the future as we continue to expand the functionality of our app. For those that institutions require the use of scoped dev keys, as of July 2019, here are the permissions currently required:
 
-- url:GET|api/v1/courses/:course_id:/files
-- url:GET|api/v1/files/:id/public_url
+- url:GET|/api/v1/courses/:course_id/files
+- url:GET|/api/v1/files/:id/public_url
 
 These are shown in the screenshots below:
 
