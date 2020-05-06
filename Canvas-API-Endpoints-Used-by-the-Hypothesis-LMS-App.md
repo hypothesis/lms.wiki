@@ -6,6 +6,9 @@ Canvas admins should know that the Canvas File Picker accesses the following Can
 
 1. The [List Files API](https://canvas.instructure.com/doc/api/files.html#method.files.api_index) (to show the teacher the list of Canvas files to choose from)
 2. The [Inline Preview URL API](https://canvas.instructure.com/doc/api/files.html#method.files.public_url) (to get a "public" URL for the file so we can show the file to the user and let them annotate it)
+3. The [Get a single course API](https://canvas.instructure.com/doc/api/courses.html#method.courses.show) to get a list of a student's sections for a course
+4. The [List course sections API](https://canvas.instructure.com/doc/api/sections.html#method.sections.index) to get a list of all a course's sections
+5. The [Courses > Get single user API](https://canvas.instructure.com/doc/api/courses.html#method.courses.user) to get a list of a student's sections for showing in SpeedGrader
 
 ## Scoped dev keys 
 Canvas allows admins to [create scoped developer keys](https://canvas.instructure.com/doc/api/file.developer_keys.html), so that external apps and tools are not granted access to any data that is not required for the app/tool to function. Previously, our LMS app did not specify scopes when requesting an OAuth token, which meant scoped dev keys did not work. This was fixed in [https://github.com/hypothesis/lms/issues/806](lms/806).
@@ -14,11 +17,10 @@ The use of scoped dev keys is not encouraged, as we might need to adjust the per
 
 - url:GET|/api/v1/courses/:course_id/files
 - url:GET|/api/v1/files/:id/public_url
-
-These are shown in the screenshots below:
-
-![](https://user-images.githubusercontent.com/30059933/62153071-ae545600-b2b8-11e9-8ece-2346b56cecc9.png)
-![](https://user-images.githubusercontent.com/30059933/62153103-bc09db80-b2b8-11e9-8a24-a1153d5bb852.png)
+- url:GET|/api/v1/courses/:id
+- url:GET|/api/v1/courses/:course_id/sections
+- url:GET|/api/v1/courses/:course_id/users/:id
+- The **Allow Include Parameters** checkbox must also be checked (we have to use "includes" parameters to retrieve lists of sections for courses)
 
 If a user has installed the app with a scoped Canvas Developer Key and the Canvas File Picker does not show up, ensure that:
 - The user has checked the correct permissions
