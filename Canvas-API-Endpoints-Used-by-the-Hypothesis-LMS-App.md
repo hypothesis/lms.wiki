@@ -1,4 +1,4 @@
-The Hypothesis LMS app includes an optional feature for Canvas which allows users to select PDFs from their Canvas course file repository. Enabling this feature requires [creating a Canvas developer key](https://web.hypothes.is/help/creating-canvas-developer-credentials-for-the-hypothesis-lms-app/) before proceeding with app installation. 
+The Hypothesis LMS app includes an optional feature set for Canvas which allows users to select PDFs from their Canvas course file repository and to create groups within a course corresponding to Sections. Enabling this feature set requires [creating a Canvas developer key](https://web.hypothes.is/help/creating-canvas-developer-credentials-for-the-hypothesis-lms-app/) before proceeding with app installation. 
 
 If a Canvas developer key is not provided during the app install process, users will still be able to create Hypothesis-enabled readings with public URLs and PDFs from their Google Drive accounts. 
 
