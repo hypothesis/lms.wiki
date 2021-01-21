@@ -10,7 +10,7 @@ These are used to verify the launch request:
 
 * `oauth_consumer_key`, `oauth_shared_secret`, `oauth_signature_method`, `oauth_timestamp`, `oauth_nonce`, `oauth_version`, `oauth_signature`.
 
-### Other parameters
+### Other required parameters
 
 * `lti_message_type`, `lti_version`, `resource_link_id`: These LTI parameters are required for all LTI requests (not specific to Hypothesis integration). For more information on how our app uses `resource_link_id`, see [this document](https://github.com/hypothesis/lms/wiki/The-Hypothesis-LMS-app-and-resource_link_id).
 * `tool_consumer_instance_guid`: This parameter identifies the LMS instance (e.g. institution) making the request and is needed to differentiate users between LMS instances and correctly associate course groups with their LMS instance.
@@ -20,6 +20,11 @@ These are used to verify the launch request:
 * `context_id`: Unique ID for the current course; used to identify application resources related to the current course
 * `launch_presentation_return_url`: This URL helps the application know where to return the user after completing an action
 * `lis_person_name_full`, `lis_person_name_given`, `lis_person_name_family`: Used to generate human-readable display names for Hypothesis LMS users.
+
+### Parameters required for grading support
+
+* `lis_outcome_service_url`: Location (URL) of service to which grades can be submitted
+* `lis_result_sourcedid`: Opaque identifier provided by the LMS to identify a submission
 
 ## Unused LTI Parameters
 
