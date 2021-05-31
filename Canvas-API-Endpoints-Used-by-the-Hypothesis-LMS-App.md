@@ -1,4 +1,9 @@
-The Hypothesis LMS app includes an optional feature set for Canvas which allows users to select PDFs from their Canvas course file repository and to create groups within a course corresponding to Sections. Enabling this feature set requires [creating a Canvas developer key](https://web.hypothes.is/help/creating-canvas-developer-credentials-for-the-hypothesis-lms-app/) before proceeding with app installation. 
+The Hypothesis LMS app includes an optional feature set for Canvas which allows users to:
+- Select PDFs from their Canvas course file repository
+- Create groups within a course corresponding to Sections
+- Launch a reading using an specific Canvas group set
+
+Enabling this feature set requires [creating a Canvas developer key](https://web.hypothes.is/help/creating-canvas-developer-credentials-for-the-hypothesis-lms-app/) before proceeding with app installation. 
 
 If a Canvas developer key is not provided during the app install process, users will still be able to create Hypothesis-enabled readings with public URLs and PDFs from their Google Drive accounts. 
 
@@ -9,6 +14,9 @@ Canvas admins should know that the Canvas File Picker accesses the following Can
 3. The [Get a single course API](https://canvas.instructure.com/doc/api/courses.html#method.courses.show) to get a list of a student's sections for a course
 4. The [List course sections API](https://canvas.instructure.com/doc/api/sections.html#method.sections.index) to get a list of all a course's sections
 5. The [Courses > Get single user API](https://canvas.instructure.com/doc/api/courses.html#method.courses.user) to get a list of a student's sections for showing in SpeedGrader
+6. The [Courses > Group Categories](https://canvas.instructure.com/doc/api/group_categories.html#method.group_categories.index) to list the available group categories when creating Group assignments
+7. The [ Group Categories > Groups ](https://canvas.instructure.com/doc/api/group_categories.html#method.group_categories.groups) to allow teachers to switch between different groups of a group assignment
+8. The [ Course > Groups ](https://canvas.instructure.com/doc/api/groups.html#method.groups.context_index) to get to which group a student belongs in a group category
 
 ## Scoped dev keys 
 Canvas allows admins to [create scoped developer keys](https://canvas.instructure.com/doc/api/file.developer_keys.html), so that external apps and tools are not granted access to any data that is not required for the app/tool to function. Previously, our LMS app did not specify scopes when requesting an OAuth token, which meant scoped dev keys did not work. This was fixed in [https://github.com/hypothesis/lms/issues/806](lms/806).
@@ -20,6 +28,9 @@ The use of scoped dev keys is not encouraged, as we might need to adjust the per
 - `url:GET|/api/v1/courses/:id`
 - `url:GET|/api/v1/courses/:course_id/sections`
 - `url:GET|/api/v1/courses/:course_id/users/:id`
+- `url:GET|/api/v1/courses/:course_id/group_categories`
+- `url:GET|/api/v1/group_categories/:group_category_id/groups`
+- `url:GET|/api/v1/courses/:course_id/groups`
 - The **Allow Include Parameters** checkbox must also be checked (we have to use "includes" parameters to retrieve lists of sections for courses)
 
 If a user has installed the app with a scoped Canvas Developer Key and the Canvas File Picker does not show up, ensure that:
