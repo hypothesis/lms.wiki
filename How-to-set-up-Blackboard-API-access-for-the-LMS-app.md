@@ -37,4 +37,4 @@ This needs to be done on each individual Blackboard site that wants to use our B
 This needs to be done on each individual Blackboard site that wants to use our Blackboard API-based features. It has to be done by an admin of the Blackboard site. This has already been done on our test site (https://aunltd-test.blackboard.com/).
 
 1. Go to the Blackboard site and log in as an administrator
-2. Go to `/ultra/admin` and click on **REST API Integrations** then **Create Integration**. Enter the production Hypothesis **Application ID** what we created on developer.blackboard.com: `36a86b89-5df8-4746-aff6-90e023e67e2a`. Enter the administrator's username as the user. Click **Submit**.
+2. Go to `/ultra/admin` and click on **REST API Integrations** then **Create Integration**. Enter the production Hypothesis **Application ID** that we created on developer.blackboard.com: `36a86b89-5df8-4746-aff6-90e023e67e2a`. Enter the administrator's username as the user. Click **Submit**.
