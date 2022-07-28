@@ -1,4 +1,4 @@
-# LTI Parameters for Hypothesis Application Integration
+# LTI 1.1 Parameters for Hypothesis Application Integration
 
 **Note: This page describes the LTI 1.1 parameters used by Hypothesis. [For the LTI 1.3 version of this page see here](https://github.com/hypothesis/lms/wiki/LTI-1.3-Parameters-Required-for-Hypothesis-LMS-App-Integration).**
 
