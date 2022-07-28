@@ -41,6 +41,24 @@ Only on supported LMSs. Under the `https://purl.imsglobal.org/spec/lti-dl` claim
 * `deep_linking_settings/deep_link_return_url` URL where deeplinking request are returned.
 
 
+## Optional LTI Substitution Variables
+- `ResourceLink.title`
+    - to show the title of the assignment in app
+    - human readable reporting on assignments
+- `ResourceLink.description`
+    - to show assignment instructions in app
+    - human-readable reporting
+- `ResourceLink.available.startDateTime`
+    - to notify students when their assignment is available
+    - reporting: identify "planned" assignments which indicates "embedded" use, a KPI
+- `ResourceLink.submission.endDateTime`
+    - automatically submit for students
+    - report on completion rates
+- `ResourceLink.id.history`
+    - facilitate more reliable course copy
+- `Context.id.history`
+    - facilitate more reliable course copy
+
 ## Unused LTI Parameters
 
 There are a few common LTI parameters that the Hypothesis application does _not_ need currently. It is possible some of these could be needed in the future.
