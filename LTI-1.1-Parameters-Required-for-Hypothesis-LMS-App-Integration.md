@@ -1,5 +1,7 @@
 # LTI Parameters for Hypothesis Application Integration
 
+**Note: This page describes the LTI 1.1 parameters used by Hypothesis. [For the LTI 1.3 version of this page see here](https://github.com/hypothesis/lms/wiki/LTI-1.3-Parameters-Required-for-Hypothesis-LMS-App-Integration).**
+
 The Hypothesis LMS application requires a number of LTI parameters to be available in launch requests. See [EduAppCenter's LTI POST parameter documentation](https://www.eduappcenter.com/docs/basics/post_parameters) for further information about these LTI-standard parameters.
 
 ## Required LTI Parameters
