@@ -1,6 +1,6 @@
 The Hypothesis LMS app includes an optional feature set for D2L which allows users to:
 
-- Launch a reading using an specific Blackboard group category
+- Launch a reading using an specific D2L group category
 
 ## API endpoints
 
