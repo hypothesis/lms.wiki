@@ -1,4 +1,4 @@
-The Hypothesis LMS app includes an optional feature set for Canvas which allows users to:
+The Hypothesis LMS app includes an optional feature set for Blackboard which allows users to:
 
 - Select PDFs from their Blackboard course file repository
 - Launch a reading using an specific Blackboard group set
