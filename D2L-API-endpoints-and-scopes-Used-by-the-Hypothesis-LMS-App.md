@@ -21,5 +21,6 @@ D2L admins should know that the Hypothesis LMS app accesses the following D2L AP
 Based on the list of endpoints above Hypothesis needs OAuth 2.0 keys scoped with:
 
 - `groups:group:read`
+- `core:*:*`
 
 
