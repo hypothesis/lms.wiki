@@ -40,5 +40,7 @@ for the files integration:
 
 - `content:toc:read`
 - `content:topics:read`
+- `content:file:read`
+
 
 
