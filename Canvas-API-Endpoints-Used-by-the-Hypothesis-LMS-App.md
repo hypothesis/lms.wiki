@@ -22,7 +22,7 @@ Canvas admins should know that the Hypothesis accesses the following Canvas API 
 ## Scoped dev keys 
 Canvas allows admins to [create scoped developer keys](https://canvas.instructure.com/doc/api/file.developer_keys.html), so that external apps and tools are not granted access to any data that is not required for the app/tool to function. Previously, our LMS app did not specify scopes when requesting an OAuth token, which meant scoped dev keys did not work. This was fixed in [https://github.com/hypothesis/lms/issues/806](lms/806).
 
-The use of scoped dev keys is not encouraged, as we might need to adjust the permissions/scopes needed by our app in the future as we continue to expand the functionality of our app. For those that institutions require the use of scoped dev keys, as of July 2021, here are the permissions currently required:
+The use of scoped dev keys is not encouraged, as we might need to adjust the permissions/scopes needed by our app in the future as we continue to expand the functionality of our app. For those that institutions require the use of scoped dev keys, as of April 2023, here are the permissions currently required:
 
 - `url:GET|/api/v1/courses/:course_id/files`
 - `url:GET|/api/v1/courses/:course_id/folders`
