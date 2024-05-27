@@ -58,10 +58,19 @@ Only on supported LMSs. Under the `https://purl.imsglobal.org/spec/lti-dl` claim
     - facilitate more reliable course copy
 - `Context.id.history`
     - facilitate more reliable course copy
-
-## Unused LTI Parameters
-
-There are a few common LTI parameters that the Hypothesis application does _not_ need currently. It is possible some of these could be needed in the future.
-
-* `email`
-* Any parameter in  with `tool_platform` **except** `guid`
+- `Canvas.course.startAt`
+    - submission error detection and data filters
+- `Canvas.course.endAt`
+    - submission error detection and data filters
+- `Canvas.term.name`
+    - data filters
+- `Canvas.term.startAt`
+    - data filters
+- `Canvas.term.endAt`
+    - data filters
+- `Canvas.assignment.id`
+    - submission error detection
+- `Canvas.assignment.allowedAttempts`
+    - submission error detection
+- `Canvas.assignment.submission.studentAttempts`
+    - submission error detection
